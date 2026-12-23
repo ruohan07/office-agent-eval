@@ -1,0 +1,26 @@
+{
+  "B194": {
+    "winner": "乙",
+    "error_a": 15.67,
+    "error_b": 4.67,
+    "n_days": 3
+  },
+  "D652": {
+    "winner": "乙",
+    "value_a": 12,
+    "value_b": 20,
+    "unit": "件"
+  },
+  "B415": {
+    "winner": "甲",
+    "error_a": 15.0,
+    "error_b": 26.0,
+    "n_days": 4
+  },
+  "D369": {
+    "winner": "甲",
+    "value_a": 3.0,
+    "value_b": 1.0,
+    "unit": "%"
+  }
+}
