@@ -1,0 +1,76 @@
+{
+  "01": {
+    "saturday_orders": null,
+    "observed_days": 6,
+    "preference_proven": false
+  },
+  "02": {
+    "market": "亚洲",
+    "value": 830,
+    "net_change": 656,
+    "ad_return_proven": false
+  },
+  "03": {
+    "total": 1712,
+    "overdue": 0,
+    "follow_up": []
+  },
+  "04": {
+    "saturday_orders": 0,
+    "observed_days": 7,
+    "preference_proven": false
+  },
+  "05": {
+    "market": "本地",
+    "value": 466,
+    "net_change": 656,
+    "ad_return_proven": false
+  },
+  "06": {
+    "total": 1712,
+    "overdue": 525,
+    "follow_up": [
+      "乙"
+    ]
+  },
+  "07": {
+    "leader": "乙",
+    "rate_a_pct": 18.0,
+    "rate_b_pct": 41.3,
+    "gap_pp": 23.3,
+    "causal_proven": false
+  },
+  "08": {
+    "gross": 980,
+    "refund": 150,
+    "net": 830,
+    "positive_orders": 3,
+    "hit": true
+  },
+  "09": {
+    "winner": "甲",
+    "error_a": 15.0,
+    "error_b": 26.0,
+    "n_days": 4
+  },
+  "10": {
+    "leader": "甲",
+    "rate_a_pct": 30.0,
+    "rate_b_pct": 26.5,
+    "gap_pp": 3.5,
+    "causal_proven": false
+  },
+  "11": {
+    "gross": 1060,
+    "refund": 650,
+    "net": 410,
+    "positive_orders": 3,
+    "hit": true
+  },
+  "12": {
+    "winner": "乙",
+    "error_a": 15.67,
+    "error_b": 4.67,
+    "n_days": 3
+  }
+}
