@@ -6,11 +6,11 @@
 
 ## 作品集
 
-**[在线阅读完整作品集（PDF · 6 页）](office-agent-eval-portfolio.pdf)** · [下载 PDF](office-agent-eval-portfolio.pdf?raw=true)
+**[在线阅读完整作品集（6 页）](https://ruohan07.github.io/office-agent-eval/)** · [PDF 原件](https://ruohan07.github.io/office-agent-eval/portfolio.pdf)
 
-<a href="https://github.com/ruohan07/office-agent-eval/blob/main/office-agent-eval-portfolio.pdf"><img src="https://raw.githubusercontent.com/ruohan07/office-agent-eval/main/portfolio-preview.png" alt="办公 Agent 经营简报评测 · 项目摘要（点击阅读完整 PDF）" width="440"></a>
+<a href="https://ruohan07.github.io/office-agent-eval/"><img src="https://raw.githubusercontent.com/ruohan07/office-agent-eval/main/portfolio-preview.png" alt="办公 Agent 经营简报评测 · 项目摘要（点击在线阅读完整作品集）" width="440"></a>
 
-首页预览，点击图片即可阅读完整作品集，含评测设计、仓配与补货案例、逐页判断及产品改进建议。
+点击首页预览进入网页版作品集，可直接滚动阅读全部六页，支持下载原始 PDF。
 
 ## 主要发现
 
