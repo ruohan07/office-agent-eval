@@ -6,7 +6,7 @@
 
 ## 作品集
 
-**[在线阅读完整作品集（6 页）](https://ruohan07.github.io/office-agent-eval/)** · [PDF 原件]([https://ruohan07.github.io/office-agent-eval/portfolio.pdf](https://github.com/ruohan07/office-agent-eval/blob/main/docs/%E5%8A%9E%E5%85%ACAgent%E7%BB%8F%E8%90%A5%E7%AE%80%E6%8A%A5%E8%AF%84%E6%B5%8B_%E5%BC%A0%E8%8B%A5%E6%B6%B5.pdf))
+**[在线阅读完整作品集（6 页）](https://ruohan07.github.io/office-agent-eval/)** · [PDF 原件]([https://github.com/ruohan07/office-agent-eval/blob/main/docs/%E5%8A%9E%E5%85%ACAgent%E7%BB%8F%E8%90%A5%E7%AE%80%E6%8A%A5%E8%AF%84%E6%B5%8B_%E5%BC%A0%E8%8B%A5%E6%B6%B5.pdf])
 
 <a href="https://ruohan07.github.io/office-agent-eval/"><img src="https://raw.githubusercontent.com/ruohan07/office-agent-eval/main/portfolio-preview.png" alt="办公 Agent 经营简报评测 · 项目摘要（点击在线阅读完整作品集）" width="440"></a>
 
